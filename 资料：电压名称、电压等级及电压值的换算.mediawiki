@@ -1,0 +1,27 @@
+注：本表中Tier即为电压等级，与电压的换算关系为8*4^tier。
+{|
+!简写
+!英文全称
+!对应电压值
+!Tier
+|-
+|ULV||Ultra Low Voltage||8||0
+|-
+|LV||Low Voltage||32||1
+|-
+|MV||Medium Voltage||128||2
+|-
+|HV||High Voltage||512||3
+|-
+|EV||Extreme Voltage||2048||4
+|-
+|IV||Insane Voltage||8192||5
+|-
+|LuV||Ludicrous Voltage||32768||6
+|-
+|ZPMV||ZPM Voltage||131072||7
+|-
+|UV||Ultimate Voltage||524288||8
+|-
+|MaxV||Maximum Voltage||2147483647||14
+|}
